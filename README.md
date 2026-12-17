@@ -1,3 +1,6 @@
+> [!NOTE]
+> This is the archive of a simple REST API that I made in NestJS as part of my recruitment process to [KN Solvro](https://solvro.pwr.edu.pl) in my first semester of university. It's not amazing, it's not impressive, but I have no reason to hide it. And I wanted the last commit on it to be conventional. If you're wondering, yes, I did get in.
+
 ## ℹ️ About the deadline and the other branch
 
 **Dear Solvro team,**
